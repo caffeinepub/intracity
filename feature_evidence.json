@@ -1,0 +1,217 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-hero-section-with-a-prominent-booking-search-form-that-allows-users-to-select-origin-city-mumbai-pune-destination-city-pune-mumbai-travel-date-and-number-of-passengers",
+      "featureTitle": "Create a hero section with a prominent booking search form that allows users to select origin city (Mumbai/Pune), destination city (Pune/Mumbai), travel date, and number of passengers",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-trust-indicators-section-showing-safety-certifications-years-of-service-total-passengers-served-and-customer-satisfaction-rating",
+      "featureTitle": "Display trust indicators section showing safety certifications, years of service, total passengers served, and customer satisfaction rating",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/TrustIndicators.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-route-coverage-section-highlighting-the-mumbai-pune-route-with-pickup-and-drop-location-details-for-both-cities",
+      "featureTitle": "Create a route coverage section highlighting the Mumbai ⇄ Pune route with pickup and drop location details for both cities",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/RouteCoverage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-bus-types-section-showcasing-different-bus-categories-available-ac-seater-ac-sleeper-non-ac-with-images-and-key-features",
+      "featureTitle": "Display bus types section showcasing different bus categories available (AC Seater, AC Sleeper, Non-AC) with images and key features",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BusTypes.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-amenities-section-highlighting-bus-features-such-as-wifi-charging-ports-comfortable-seats-air-conditioning-entertainment-and-safety-features",
+      "featureTitle": "Create an amenities section highlighting bus features such as WiFi, charging ports, comfortable seats, air conditioning, entertainment, and safety features",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Amenities.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-pricing-section-displaying-fare-ranges-with-any-active-offers-discounts-or-promotional-deals",
+      "featureTitle": "Build a pricing section displaying fare ranges with any active offers, discounts, or promotional deals",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Pricing.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-booking-steps-section-explaining-the-simple-3-4-step-process-from-search-to-ticket-confirmation",
+      "featureTitle": "Create a booking steps section explaining the simple 3-4 step process from search to ticket confirmation",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BookingSteps.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-customer-reviews-section-displaying-testimonials-with-ratings-customer-names-and-review-text",
+      "featureTitle": "Add a customer reviews section displaying testimonials with ratings, customer names, and review text",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CustomerReviews.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-comprehensive-footer-with-company-information-quick-links-contact-details-social-media-links-and-whatsapp-contact-button",
+      "featureTitle": "Design a comprehensive footer with company information, quick links, contact details, social media links, and WhatsApp contact button",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-multiple-high-converting-cta-buttons-throughout-the-page-optimized-for-whatsapp-leads-and-direct-bookings-with-clear-action-oriented-text",
+      "featureTitle": "Implement multiple high-converting CTA buttons throughout the page optimized for WhatsApp leads and direct bookings with clear action-oriented text",
+      "files": [
+        "frontend/src/components/CTAButton.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/Pricing.tsx",
+        "frontend/src/utils/whatsapp.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-creative-professional-visual-theme-with-a-cohesive-color-palette-avoiding-blue-and-purple-modern-typography-and-consistent-spacing-that-conveys-trust-speed-and-reliability-suitable-for-an-indian-intercity-bus-booking-service",
+      "featureTitle": "Apply a creative, professional visual theme with a cohesive color palette (avoiding blue and purple), modern typography, and consistent spacing that conveys trust, speed, and reliability suitable for an Indian intercity bus booking service",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

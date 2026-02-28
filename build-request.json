@@ -1,0 +1,237 @@
+{
+  "kind": "build_request",
+  "title": "Create landing page for bus booking website",
+  "projectName": "Intracity Busride",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a hero section with a prominent booking search form that allows users to select origin city (Mumbai/Pune), destination city (Pune/Mumbai), travel date, and number of passengers",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Hero section with booking search"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is visible above the fold",
+        "Booking form includes origin, destination, date, and passenger count fields",
+        "Form validates required fields before submission",
+        "Mobile-optimized layout"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Display trust indicators section showing safety certifications, years of service, total passengers served, and customer satisfaction rating",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Trust indicators"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Trust indicators are prominently displayed",
+        "Includes at least 4 trust metrics with icons",
+        "Responsive design for mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a route coverage section highlighting the Mumbai ⇄ Pune route with pickup and drop location details for both cities",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Route coverage",
+          "Pickup & drop locations"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Route map or visual representation of Mumbai-Pune corridor",
+        "List of pickup points in Mumbai",
+        "List of drop points in Pune",
+        "Bidirectional route clearly indicated"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Display bus types section showcasing different bus categories available (AC Seater, AC Sleeper, Non-AC) with images and key features",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Bus types"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 3 bus type categories displayed",
+        "Each bus type shows image, name, and key features",
+        "Card-based layout with consistent styling"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create an amenities section highlighting bus features such as WiFi, charging ports, comfortable seats, air conditioning, entertainment, and safety features",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Amenities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Grid or icon-based layout of amenities",
+        "At least 6 amenities displayed with icons",
+        "Clear visual hierarchy and spacing"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build a pricing section displaying fare ranges with any active offers, discounts, or promotional deals",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Pricing + offers"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Pricing cards for different bus types",
+        "Offer badges or discount indicators where applicable",
+        "Clear call-to-action buttons for each pricing tier"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a booking steps section explaining the simple 3-4 step process from search to ticket confirmation",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Booking steps"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual timeline or numbered steps layout",
+        "Each step clearly labeled with description",
+        "Icons or illustrations for each step"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add a customer reviews section displaying testimonials with ratings, customer names, and review text",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Customer reviews"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 3-5 customer testimonials displayed",
+        "Star ratings visible for each review",
+        "Customer name and optional photo placeholder",
+        "Carousel or grid layout"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Design a comprehensive footer with company information, quick links, contact details, social media links, and WhatsApp contact button",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "Footer layout"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Multi-column footer layout",
+        "Company info, navigation links, and contact details included",
+        "WhatsApp contact button prominently displayed",
+        "Social media icons linked",
+        "Copyright and legal links present"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Implement multiple high-converting CTA buttons throughout the page optimized for WhatsApp leads and direct bookings with clear action-oriented text",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ],
+        "quotes": [
+          "CTA strategy",
+          "Maximum WhatsApp leads",
+          "Direct online bookings"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary CTA in hero section",
+        "WhatsApp CTA button with distinct styling",
+        "Secondary CTAs placed strategically throughout sections",
+        "Mobile-optimized CTA placement and sizing"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Apply a creative, professional visual theme with a cohesive color palette (avoiding blue and purple), modern typography, and consistent spacing that conveys trust, speed, and reliability suitable for an Indian intercity bus booking service",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Consistent color scheme applied across all sections",
+        "Typography hierarchy clearly defined",
+        "Visual style conveys professionalism and trust",
+        "Design is mobile-first and responsive"
+      ]
+    }
+  ],
+  "constraints": [
+    "Must be mobile-first and fully responsive",
+    "Must focus on high conversion rates for bookings and WhatsApp leads",
+    "Must be optimized for Indian customers and the Mumbai-Pune route context"
+  ],
+  "nonGoals": [
+    "Backend booking system integration",
+    "Payment processing functionality",
+    "Admin dashboard",
+    "WhatsApp automation flows",
+    "Database implementation",
+    "User authentication"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Modern bus exterior photo for hero background, showing professional intercity bus (hero-bus.dim_1920x1080.png)",
+      "AC Seater bus interior photo showing comfortable seating (bus-ac-seater.dim_600x400.png)",
+      "AC Sleeper bus interior photo showing sleeper berths (bus-ac-sleeper.dim_600x400.png)",
+      "Non-AC bus interior photo (bus-nonac.dim_600x400.png)",
+      "Mumbai cityscape illustration for route section (mumbai-city.dim_800x600.png)",
+      "Pune cityscape illustration for route section (pune-city.dim_800x600.png)"
+    ],
+    "edits": []
+  }
+}

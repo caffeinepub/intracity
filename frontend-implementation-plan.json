@@ -1,0 +1,265 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Intracity Busride Landing Page",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create hero section with booking search form for origin, destination, date, and passenger selection",
+      "acceptanceCriteria": [
+        "Hero section is visible above the fold",
+        "Booking form includes origin, destination, date, and passenger count fields",
+        "Form validates required fields before submission",
+        "Mobile-optimized layout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component with booking search form. Include form fields for origin city (Mumbai/Pune dropdown), destination city (Pune/Mumbai dropdown), travel date picker, and passenger count selector. Add form validation. Use generated image frontend/public/assets/generated/hero-bus.dim_1920x1080.png as background. Implement mobile-first responsive design with the hero section prominent above the fold."
+        },
+        {
+          "path": "frontend/src/components/BookingForm.tsx",
+          "operation": "create",
+          "description": "Create reusable booking form component with controlled inputs for origin, destination, date, and passengers. Implement client-side validation for required fields. Include clear error messaging and accessible form labels. Ensure mobile-optimized touch targets and layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HeroSection component as the first section of the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Display trust indicators section with safety certifications, service years, passengers served, and satisfaction rating",
+      "acceptanceCriteria": [
+        "Trust indicators are prominently displayed",
+        "Includes at least 4 trust metrics with icons",
+        "Responsive design for mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TrustIndicators.tsx",
+          "operation": "create",
+          "description": "Create trust indicators section component displaying 4+ metrics: safety certifications, years of service, total passengers served, and customer satisfaction rating. Use icon-based cards layout with clear visual hierarchy. Implement responsive grid that adapts from mobile (stacked) to desktop (horizontal layout)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render TrustIndicators component after the hero section in the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create route coverage section highlighting Mumbai ⇄ Pune route with pickup and drop locations",
+      "acceptanceCriteria": [
+        "Route map or visual representation of Mumbai-Pune corridor",
+        "List of pickup points in Mumbai",
+        "List of drop points in Pune",
+        "Bidirectional route clearly indicated"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/RouteCoverage.tsx",
+          "operation": "create",
+          "description": "Create route coverage section component showcasing Mumbai ⇄ Pune bidirectional route. Display visual representation of the corridor using generated images frontend/public/assets/generated/mumbai-city.dim_800x600.png and frontend/public/assets/generated/pune-city.dim_800x600.png. Include lists of pickup points in Mumbai and drop points in Pune. Show bidirectional arrows or indicators. Implement responsive layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render RouteCoverage component after the trust indicators section in the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Display bus types section with AC Seater, AC Sleeper, and Non-AC categories including images and features",
+      "acceptanceCriteria": [
+        "At least 3 bus type categories displayed",
+        "Each bus type shows image, name, and key features",
+        "Card-based layout with consistent styling"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BusTypes.tsx",
+          "operation": "create",
+          "description": "Create bus types section component displaying 3 categories: AC Seater, AC Sleeper, and Non-AC. Use card-based layout with generated images frontend/public/assets/generated/bus-ac-seater.dim_600x400.png, frontend/public/assets/generated/bus-ac-sleeper.dim_600x400.png, and frontend/public/assets/generated/bus-nonac.dim_600x400.png. Include bus name, image, and key features list for each type. Apply consistent card styling with hover effects. Implement responsive grid layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render BusTypes component after the route coverage section in the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create amenities section highlighting WiFi, charging ports, seats, AC, entertainment, and safety features",
+      "acceptanceCriteria": [
+        "Grid or icon-based layout of amenities",
+        "At least 6 amenities displayed with icons",
+        "Clear visual hierarchy and spacing"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Amenities.tsx",
+          "operation": "create",
+          "description": "Create amenities section component displaying 6+ bus features: WiFi, charging ports, comfortable seats, air conditioning, entertainment, and safety features. Use icon-based grid layout with clear visual hierarchy. Include icon, title, and brief description for each amenity. Implement responsive grid that adapts from 2 columns (mobile) to 3-4 columns (desktop)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Amenities component after the bus types section in the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Build pricing section with fare ranges, offers, discounts, and promotional deals",
+      "acceptanceCriteria": [
+        "Pricing cards for different bus types",
+        "Offer badges or discount indicators where applicable",
+        "Clear call-to-action buttons for each pricing tier"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Pricing.tsx",
+          "operation": "create",
+          "description": "Create pricing section component displaying fare ranges for different bus types. Use pricing card layout with offer badges and discount indicators. Include clear CTA buttons for each tier (Book Now, Contact via WhatsApp). Highlight featured or discounted options. Implement responsive card grid layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Pricing component after the amenities section in the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create booking steps section explaining 3-4 step process from search to ticket confirmation",
+      "acceptanceCriteria": [
+        "Visual timeline or numbered steps layout",
+        "Each step clearly labeled with description",
+        "Icons or illustrations for each step"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BookingSteps.tsx",
+          "operation": "create",
+          "description": "Create booking steps section component displaying 3-4 step process (e.g., Search, Select, Book, Confirm). Use visual timeline or numbered steps layout with icons/illustrations for each step. Include clear labels and descriptions. Implement responsive layout that adapts from vertical (mobile) to horizontal timeline (desktop)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render BookingSteps component after the pricing section in the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add customer reviews section with testimonials, ratings, names, and review text",
+      "acceptanceCriteria": [
+        "At least 3-5 customer testimonials displayed",
+        "Star ratings visible for each review",
+        "Customer name and optional photo placeholder",
+        "Carousel or grid layout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CustomerReviews.tsx",
+          "operation": "create",
+          "description": "Create customer reviews section component displaying 3-5 testimonials. Use card-based layout (grid or carousel) with star ratings, customer names, optional photo placeholders, and review text. Implement mobile-responsive design. Consider carousel navigation for multiple reviews on mobile."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render CustomerReviews component after the booking steps section in the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Design comprehensive footer with company info, links, contact details, social media, and WhatsApp button",
+      "acceptanceCriteria": [
+        "Multi-column footer layout",
+        "Company info, navigation links, and contact details included",
+        "WhatsApp contact button prominently displayed",
+        "Social media icons linked",
+        "Copyright and legal links present"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create comprehensive footer component with multi-column layout. Include company information section, quick links navigation, contact details (phone, email, address), prominent WhatsApp contact button, social media icon links, and copyright/legal links. Implement responsive layout that stacks columns on mobile and displays multi-column grid on desktop."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Footer component as the final section of the landing page layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement multiple high-converting CTA buttons for WhatsApp leads and direct bookings throughout the page",
+      "acceptanceCriteria": [
+        "Primary CTA in hero section",
+        "WhatsApp CTA button with distinct styling",
+        "Secondary CTAs placed strategically throughout sections",
+        "Mobile-optimized CTA placement and sizing"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CTAButton.tsx",
+          "operation": "create",
+          "description": "Create reusable CTA button component with variants (primary, WhatsApp, secondary). Include action-oriented text props and click handlers. Implement distinct WhatsApp button styling with icon. Ensure mobile-optimized sizing and touch targets. Make accessible with proper ARIA labels."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Add primary CTA button in hero section using CTAButton component. Place prominently with action-oriented text like 'Book Now' or 'Search Buses'."
+        },
+        {
+          "path": "frontend/src/components/Pricing.tsx",
+          "operation": "modify",
+          "description": "Add CTA buttons to each pricing card using CTAButton component. Include both booking and WhatsApp contact options."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Add prominent WhatsApp CTA button in footer using CTAButton component with distinct styling."
+        },
+        {
+          "path": "frontend/src/utils/whatsapp.ts",
+          "operation": "create",
+          "description": "Create utility function to generate WhatsApp contact links with pre-filled messages. Accept optional parameters for context (e.g., bus type, route)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Apply creative professional visual theme with cohesive color palette (avoiding blue/purple), modern typography, and consistent spacing",
+      "acceptanceCriteria": [
+        "Consistent color scheme applied across all sections",
+        "Typography hierarchy clearly defined",
+        "Visual style conveys professionalism and trust",
+        "Design is mobile-first and responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define cohesive color palette suitable for Indian intercity bus service (avoiding blue and purple, consider warm oranges, greens, or earth tones). Establish CSS custom properties for primary, secondary, accent colors, and semantic colors (success, warning, etc.). Define typography hierarchy with modern font stack. Set consistent spacing scale and border radius values. Ensure mobile-first responsive design foundations."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind configuration with custom color palette, typography scale, and spacing values that align with the visual theme defined in index.css. Configure theme to convey trust, speed, and reliability. Ensure mobile-first breakpoints are properly configured."
+        }
+      ]
+    }
+  ]
+}

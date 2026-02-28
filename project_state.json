@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Building a landing page website for a professional intercity bus booking company (Intracity/Busride) operating Mumbai ⇄ Pune routes with booking search, WhatsApp integration, and high-conversion design",
+  "architectural_notes": [
+    "Brand name: Intracity / Busride",
+    "Primary routes: Mumbai ⇄ Pune",
+    "Business model: Online + WhatsApp booking + fleet operations",
+    "Mobile-first design approach",
+    "Focus on WhatsApp leads and direct online bookings"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Modern bus exterior photo for hero background, showing professional intercity bus (hero-bus.dim_1920x1080.png)\n- AC Seater bus interior photo showing comfortable seating (bus-ac-seater.dim_600x400.png)\n- AC Sleeper bus interior photo showing sleeper berths (bus-ac-sleeper.dim_600x400.png)\n- Non-AC bus interior photo (bus-nonac.dim_600x400.png)\n- Mumbai cityscape illustration for route section (mumbai-city.dim_800x600.png)\n- Pune cityscape illustration for route section (pune-city.dim_800x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-with-a-prominent-booking-search-form-that-allows-users-to-select-origin-city-mumbai-pune-destination-city-pune-mumbai-travel-date-and-number-of-passengers",
+      "title": "Create a hero section with a prominent booking search form that allows users to select origin city (Mumbai/Pune), destination city (Pune/Mumbai), travel date, and number of passengers",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-trust-indicators-section-showing-safety-certifications-years-of-service-total-passengers-served-and-customer-satisfaction-rating",
+      "title": "Display trust indicators section showing safety certifications, years of service, total passengers served, and customer satisfaction rating",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-route-coverage-section-highlighting-the-mumbai-pune-route-with-pickup-and-drop-location-details-for-both-cities",
+      "title": "Create a route coverage section highlighting the Mumbai ⇄ Pune route with pickup and drop location details for both cities",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-bus-types-section-showcasing-different-bus-categories-available-ac-seater-ac-sleeper-non-ac-with-images-and-key-features",
+      "title": "Display bus types section showcasing different bus categories available (AC Seater, AC Sleeper, Non-AC) with images and key features",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-amenities-section-highlighting-bus-features-such-as-wifi-charging-ports-comfortable-seats-air-conditioning-entertainment-and-safety-features",
+      "title": "Create an amenities section highlighting bus features such as WiFi, charging ports, comfortable seats, air conditioning, entertainment, and safety features",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-pricing-section-displaying-fare-ranges-with-any-active-offers-discounts-or-promotional-deals",
+      "title": "Build a pricing section displaying fare ranges with any active offers, discounts, or promotional deals",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-booking-steps-section-explaining-the-simple-3-4-step-process-from-search-to-ticket-confirmation",
+      "title": "Create a booking steps section explaining the simple 3-4 step process from search to ticket confirmation",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-customer-reviews-section-displaying-testimonials-with-ratings-customer-names-and-review-text",
+      "title": "Add a customer reviews section displaying testimonials with ratings, customer names, and review text",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-comprehensive-footer-with-company-information-quick-links-contact-details-social-media-links-and-whatsapp-contact-button",
+      "title": "Design a comprehensive footer with company information, quick links, contact details, social media links, and WhatsApp contact button",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-multiple-high-converting-cta-buttons-throughout-the-page-optimized-for-whatsapp-leads-and-direct-bookings-with-clear-action-oriented-text",
+      "title": "Implement multiple high-converting CTA buttons throughout the page optimized for WhatsApp leads and direct bookings with clear action-oriented text",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-creative-professional-visual-theme-with-a-cohesive-color-palette-avoiding-blue-and-purple-modern-typography-and-consistent-spacing-that-conveys-trust-speed-and-reliability-suitable-for-an-indian-intercity-bus-booking-service",
+      "title": "Apply a creative, professional visual theme with a cohesive color palette (avoiding blue and purple), modern typography, and consistent spacing that conveys trust, speed, and reliability suitable for an Indian intercity bus booking service",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Customer landing page with hero section, booking search, trust indicators, route coverage, pickup/drop locations, bus types, amenities, pricing, reviews, and footer",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Intracity",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

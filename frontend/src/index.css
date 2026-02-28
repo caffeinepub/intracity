@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Warm, trustworthy color palette for Indian bus service */
+        /* Primary: Deep Orange/Rust - conveys energy, warmth, and reliability */
+        --background: 0.98 0 0;
+        --foreground: 0.15 0 0;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0 0;
+        
+        /* Primary: Deep rust orange */
+        --primary: 0.45 0.18 35;
+        --primary-foreground: 0.98 0 0;
+        
+        /* Secondary: Warm neutral */
+        --secondary: 0.92 0.01 60;
+        --secondary-foreground: 0.15 0 0;
+        
+        /* Muted: Light warm gray */
+        --muted: 0.95 0.01 60;
+        --muted-foreground: 0.50 0.02 60;
+        
+        /* Accent: Vibrant saffron/amber - Indian cultural connection */
+        --accent: 0.70 0.20 60;
+        --accent-foreground: 0.15 0 0;
+        
+        /* Destructive: Red for errors */
+        --destructive: 0.55 0.24 25;
+        --destructive-foreground: 0.98 0 0;
+        
+        /* Borders and inputs */
+        --border: 0.88 0.01 60;
+        --input: 0.88 0.01 60;
+        --ring: 0.45 0.18 35;
+        
+        /* Chart colors */
+        --chart-1: 0.70 0.20 60;
+        --chart-2: 0.45 0.18 35;
+        --chart-3: 0.60 0.15 45;
+        --chart-4: 0.80 0.15 70;
+        --chart-5: 0.55 0.12 50;
+    }
+
+    .dark {
+        --background: 0.15 0 0;
+        --foreground: 0.98 0 0;
+        --card: 0.20 0 0;
+        --card-foreground: 0.98 0 0;
+        --popover: 0.18 0 0;
+        --popover-foreground: 0.98 0 0;
+        
+        /* Primary: Lighter rust orange for dark mode */
+        --primary: 0.70 0.20 35;
+        --primary-foreground: 0.15 0 0;
+        
+        /* Secondary: Dark warm neutral */
+        --secondary: 0.25 0.01 60;
+        --secondary-foreground: 0.98 0 0;
+        
+        /* Muted: Dark warm gray */
+        --muted: 0.30 0.01 60;
+        --muted-foreground: 0.65 0.02 60;
+        
+        /* Accent: Bright saffron for dark mode */
+        --accent: 0.75 0.22 60;
+        --accent-foreground: 0.15 0 0;
+        
+        /* Destructive: Lighter red for dark mode */
+        --destructive: 0.65 0.22 25;
+        --destructive-foreground: 0.15 0 0;
+        
+        /* Borders and inputs */
+        --border: 0.30 0.01 60;
+        --input: 0.30 0.01 60;
+        --ring: 0.70 0.20 35;
+        
+        /* Chart colors for dark mode */
+        --chart-1: 0.75 0.22 60;
+        --chart-2: 0.70 0.20 35;
+        --chart-3: 0.65 0.18 45;
+        --chart-4: 0.80 0.18 70;
+        --chart-5: 0.60 0.15 50;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    /* Smooth scrolling */
+    html {
+        scroll-behavior: smooth;
+    }
+}

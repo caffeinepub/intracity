@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the complete landing page with all sections in order from hero to footer.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with background image, headline, and booking search form with origin, destination, date picker, passenger selector, and CTA buttons.",
+  "frontend/src/components/CTAButton.tsx": "Reusable call-to-action button component with variants for primary, WhatsApp, and secondary styles with appropriate icons and click handlers.",
+  "frontend/src/components/TrustIndicators.tsx": "Trust indicators section displaying four key metrics (safety certification, years of service, passengers served, customer rating) in a responsive grid layout.",
+  "frontend/src/components/RouteCoverage.tsx": "Route coverage section showcasing Mumbai-Pune bidirectional route with city images, pickup points in Mumbai, and drop points in Pune.",
+  "frontend/src/components/BusTypes.tsx": "Bus types section displaying three bus categories (AC Seater, AC Sleeper, Non-AC) with images, features list, and popular badge.",
+  "frontend/src/components/Amenities.tsx": "Amenities section showcasing six premium bus features (WiFi, charging ports, comfortable seats, climate control, entertainment, safety) in an icon-based grid.",
+  "frontend/src/components/Pricing.tsx": "Pricing section with three pricing tiers showing discounted fares, original prices, discount badges, features, and dual CTA buttons for booking and WhatsApp.",
+  "frontend/src/components/BookingSteps.tsx": "Booking steps section displaying a four-step process (Search, Select, Pay, Travel) with icons in a timeline layout responsive for mobile and desktop.",
+  "frontend/src/components/CustomerReviews.tsx": "Customer reviews section displaying five testimonials with avatars, star ratings, names, locations, and review text in a responsive card grid.",
+  "frontend/src/components/Footer.tsx": "Comprehensive footer with company info, quick links, contact details, social media icons, WhatsApp CTA, copyright notice, and caffeine.ai attribution.",
+  "frontend/src/utils/whatsapp.ts": "Utility function to generate WhatsApp contact links with pre-filled contextual messages for booking inquiries.",
+  "frontend/src/index.css": "Global styles with warm orange/rust and saffron color palette in OKLCH format, typography settings, and smooth scrolling for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom fonts (Inter), enhanced border radius values, soft shadows, and maintaining the warm color system."
+}
